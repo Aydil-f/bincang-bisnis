@@ -1,0 +1,179 @@
+/* css/motion.css: animasi klik, dialog, toast, dan perpindahan halaman (efek kaca) */
+:root{--ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1);--flash:rgba(255,255,255,.38)}
+
+/* Tombol, chip, kartu: tekan terasa kenyal, ada kilau kaca di titik klik */
+.btn,.chip,.cc,.tc,.arr,.vote,.pill a,.pill button,.tabbar a,.tabbar button{
+position:relative;overflow:hidden;isolation:isolate;-webkit-tap-highlight-color:transparent;
+touch-action:manipulation;transition:transform .3s var(--spring),background-color .25s var(--ease),border-color .25s var(--ease),box-shadow .3s var(--ease),color .25s var(--ease),opacity .25s var(--ease)}
+.btn::after,.chip::after,.cc::after,.tc::after,.arr::after,.vote::after,.pill a::after,.pill button::after,.tabbar a::after,.tabbar button::after{
+content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;
+background:radial-gradient(circle at var(--x,50%) var(--y,50%),var(--flash),transparent 65%);transition:opacity .6s var(--ease)}
+.btn:active::after,.chip:active::after,.cc:active::after,.tc:active::after,.arr:active::after,.vote:active::after,.pill a:active::after,.pill button:active::after,.tabbar a:active::after,.tabbar button:active::after{opacity:1;transition-duration:.06s}
+.btn:active,.chip:active,.arr:active,.vote:active,.pill a:active,.pill button:active,.tabbar a:active,.tabbar button:active{transform:scale(.96);transition-duration:.08s}
+.cc:active,.tc:active{transform:translateY(-1px) scale(.98);transition-duration:.08s}
+
+/* Dialog: muncul dan menutup halus, latar belakang mengabur */
+dialog{opacity:0;transform:translateY(28px) scale(.95);
+transition:opacity .3s var(--ease),transform .5s var(--spring),overlay .5s allow-discrete,display .5s allow-discrete}
+dialog[open]{opacity:1;transform:none}
+@starting-style{dialog[open]{opacity:0;transform:translateY(28px) scale(.95)}}
+dialog::backdrop{background:rgba(3,20,26,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);
+transition:background .4s var(--ease),backdrop-filter .4s var(--ease),-webkit-backdrop-filter .4s var(--ease),overlay .4s allow-discrete,display .4s allow-discrete}
+dialog[open]::backdrop{background:rgba(3,20,26,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+@starting-style{dialog[open]::backdrop{background:rgba(3,20,26,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}}
+
+/* Toast kaca */
+.toast{background:rgba(6,50,61,.72);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);
+box-shadow:0 8px 28px rgba(0,0,0,.25);transform:translate(-50%,14px) scale(.96);transition:opacity .3s var(--ease),transform .5s var(--spring)}
+.toast.on{transform:translate(-50%,0) scale(1)}
+
+/* Perpindahan halaman (route): memudar dengan blur tipis */
+::view-transition-old(root){animation:vt-out .12s ease-out both}
+::view-transition-new(root){animation:vt-in .22s ease-out both}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){
+*,::before,::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+
+/* Chip kategori: jangan menyusut (overflow:hidden membuat teks terpotong), geser mulus di ponsel */
+.chip{flex:none;scroll-snap-align:start}
+.chips{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+@media(max-width:700px){.chips{margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}}
+
+/* ===== Navigasi bawah: hanya untuk mobile ===== */
+
+/* Desktop: sembunyikan */
+.tabbar {
+  display: none !important;
+}
+
+/* Mobile: pil kaca melayang di tengah */
+@media (max-width: 700px) {
+  .tabbar {
+    position: fixed !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+    transform: translateX(-50%) !important;
+    width: max-content !important;
+    max-width: calc(100vw - 24px) !important;
+    margin: 0 !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 6px !important;
+    border-radius: 999px !important;
+    overflow: visible !important;
+
+    background: linear-gradient(135deg, rgba(8,40,50,.72), rgba(6,30,38,.58)) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(170%);
+    backdrop-filter: blur(18px) saturate(170%);
+    border: 1px solid rgba(255,255,255,.26) !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.3) !important;
+  }
+
+  /* Item tidak aktif: lingkaran, ikon tepat di tengah */
+  .tabbar a,
+  .tabbar button.mid {
+    flex: 0 0 46px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 46px !important;
+    height: 46px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    border-radius: 999px !important;
+    font-size: 0 !important;
+    line-height: 1 !important;
+    color: #fff !important;
+    background: rgba(255,255,255,.08) !important;
+    border: 1px solid rgba(255,255,255,.16) !important;
+    box-shadow: none !important;
+  }
+
+  .tabbar svg {
+    display: block !important;
+    flex: none !important;
+    position: static !important;
+    width: 22px !important;
+    height: 22px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    fill: none !important;
+    stroke: #fff !important;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .tabbar a span {
+    line-height: 1;
+  }
+
+  /* Item aktif: pil lebar tetap, ikon di kiri, label di kanan */
+  .tabbar a.on {
+    flex: 0 0 124px !important;
+    width: 124px !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 0 12px 0 4px !important;
+    font-size: 14px !important;
+    font-weight: 600;
+    white-space: nowrap;
+    background: linear-gradient(135deg, rgba(255,255,255,.34), rgba(255,255,255,.12)) !important;
+    border: 1px solid rgba(255,255,255,.5) !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.5) !important;
+  }
+
+  .tabbar a.on svg {
+    width: 38px !important;
+    height: 38px !important;
+    padding: 8px !important;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2EC4B6, #1fa7a8);
+    box-shadow: 0 4px 12px rgba(46,196,182,.45);
+  }
+
+  /* Tombol Buat: lingkaran bertint teal */
+  .tabbar button.mid {
+    background: linear-gradient(135deg, rgba(46,196,182,.4), rgba(46,196,182,.12)) !important;
+    border-color: rgba(138,232,223,.55) !important;
+  }
+}
+
+/* Tombol Profil saya / Gabung di header: transparan, kacanya milik .pill */
+.pill a.strong[data-auth] {
+  background: transparent !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border: 0;
+  box-shadow: none;
+  color: #fff !important;
+}
+
+.pill a.strong[data-auth]:hover {
+  background: rgba(255,255,255,.14) !important;
+}
+
+/* Kartu besar "Satu pertanyaan, banyak jawaban" */
+.cgrid .big {
+  background:
+    linear-gradient(180deg, rgba(6,50,61,0) 35%, rgba(4,30,38,.8) 100%),
+    url("/img/diskusi.svg") center / cover no-repeat !important;
+}
+
+/* Dua kotak di "Tentang kami" */
+.pics .pic {
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+.pics .pic1 { background-image: url("/img/usaha.svg") !important; }
+.pics .pic2 { background-image: url("/img/kerja.svg") !important; }

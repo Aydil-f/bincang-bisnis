@@ -1,0 +1,10 @@
+/* css/guest.css: Tampilan sebelum login */
+.gl{margin-left:14px;font-size:14px;color:#fff;opacity:.85}
+.teaser{display:none}
+body.guest .teaser{display:flex;gap:26px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:14px 20px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.teaser b{display:block;font:600 24px Fredoka,sans-serif}
+.teaser span{font-size:13px;opacity:.8}
+body.guest #home>.wrap,body.guest .watch,body.guest .hero .pill a[href="#kategori"],body.guest .hero .pill a[href="#forum"],body.guest .hero .pill a[href="#tentang"],body.guest .hero .pill [data-new]{display:none}
+body:not(.guest) .gl{display:none}
+body.guest .hero{min-height:calc(100vh - 20px);min-height:calc(100svh - 20px)}
+@media(max-width:700px){body.guest .tabbar{grid-template-columns:repeat(2,1fr)}body.guest .tabbar a[href="#kategori"],body.guest .tabbar a[href="#forum"],body.guest .tabbar .mid{display:none}body.guest .hero{min-height:calc(100svh - 16px)}body.guest .teaser{gap:18px;padding:12px 16px}.gl{display:block;margin:12px 0 0}}

@@ -1,0 +1,11 @@
+/* css/pages.css: Halaman Kategori / Forum / Tentang */
+#subhead{display:none}
+body.sub #subhead{display:block}
+body.sub header.hero{display:none}
+body.sub #home section.sec{display:none}
+body[data-pg="kategori"] #home #kategori,body[data-pg="kategori"] #home section.cur,body[data-pg="forum"] #home #forum,body[data-pg="tentang"] #home #tentang{display:block}
+body.sub #home .sh h2{display:none}
+body.sub #home .sh{justify-content:flex-end}
+@media(max-width:700px){#subhead .pill{display:none}}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

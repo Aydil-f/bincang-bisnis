@@ -1,0 +1,19 @@
+/* css/moderasi.css: lencana moderator, tombol aksi, dan panel moderasi */
+.modtag,.who .modtag{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:999px;font-size:11px;font-weight:600;line-height:1.6;color:#06323D;background:linear-gradient(135deg,#8AE8DF,#2EC4B6);vertical-align:middle}
+.dhead .modtag{font-size:13px}
+.acts{margin-left:auto;align-self:flex-start;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.acts .del{margin-left:0}
+.acts .del.soft{color:var(--muted)}
+.modbar,.mrow{display:flex;flex-wrap:wrap;gap:8px}
+.modbar{margin-bottom:12px}
+.mrow{margin-top:12px}
+.mh{margin:26px 0 12px;font-size:22px}
+.mquote{margin-top:10px;padding:12px 14px;border-radius:14px;background:var(--gin);border:1px solid var(--gline)}
+.mquote p{margin:6px 0 0}
+.mlog{padding:8px 0;border-bottom:1px solid var(--gline);font-size:14px}
+.mlog:last-child{border-bottom:0}
+.mlog span{color:var(--muted);margin-right:6px}
+.btn.danger{color:#C0392B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.danger{color:#FF8F80}}
+:root[data-theme="dark"] .btn.danger{color:#FF8F80}
+@media (max-width:520px){.who{flex-wrap:wrap}.acts{margin-left:0;width:100%;justify-content:flex-start}}

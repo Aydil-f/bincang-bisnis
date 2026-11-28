@@ -1,0 +1,26 @@
+/* css/landing.css: Tentang kami, topik pilihan, footer */
+.about{background:var(--card);border-radius:24px;padding:26px;display:grid;grid-template-columns:1fr 1.4fr;gap:22px}
+@media(max-width:820px){.about{grid-template-columns:1fr}.hero{min-height:560px}}
+.about h2{font-size:clamp(26px,3.4vw,36px)}
+.script{font:500 26px "Dancing Script",cursive}
+.about p{color:var(--muted);max-width:42ch}
+.stats{display:flex;gap:26px;margin:18px 0;flex-wrap:wrap}
+.stats b{display:block;font:600 28px Fredoka,sans-serif}
+.stats span{color:var(--muted);font-size:14px}
+.pics{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;min-height:260px}
+.pics div{border-radius:16px}
+.cur{text-align:center}
+.cur .script{color:var(--tile)}
+.cur p.sub{color:var(--muted);max-width:420px;margin:6px auto 24px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
+.big{border-radius:22px;min-height:300px;background:radial-gradient(circle at 70% 25%,#52D1D1 0,transparent 45%),linear-gradient(160deg,#0B8F9A,#06323D);display:flex;align-items:flex-end;padding:22px;color:#fff}
+.big h3{font-size:26px;max-width:12ch}
+.small{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.small{grid-template-columns:1fr}}
+.tc{background:var(--card);border-radius:18px;padding:16px;border:0;text-align:left}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--tile);display:grid;place-items:center;margin-bottom:34px}
+.tc h3{font-size:17px}
+.tc p{margin:4px 0 8px;font-size:14px;color:var(--muted)}
+.tc u{font-size:13px;font-weight:600}
+footer{padding:50px 0 40px;text-align:center;color:var(--muted);font-size:14px}

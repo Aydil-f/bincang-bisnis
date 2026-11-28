@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bincang Bisnis – Forum Bisnis Indonesia</title>
+<meta name="description" content="Bincang Bisnis: forum tempat pelaku usaha Indonesia bertanya soal pajak, legalitas, pemasaran, dan operasional, lalu mendapat jawaban dari sesama pengusaha.">
+<meta name="theme-color" content="#06323D">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Bincang Bisnis">
+<meta property="og:title" content="Bincang Bisnis – Forum Bisnis Indonesia">
+<meta property="og:description" content="Tanya, jawab, dan berbagi pengalaman usaha bersama pelaku usaha Indonesia.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306323D'/%3E%3Cpath d='M20 14h14a10 10 0 0 1 4 19 10 10 0 0 1-4 17H20z' fill='%232EC4B6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@500&family=Fredoka:wght@500;600&family=Urbanist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/categories.css">
+<link rel="stylesheet" href="css/forum.css">
+<link rel="stylesheet" href="css/landing.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/auth-profile.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/guest.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/moderasi.css">
+</head>
+<body class="guest">
+<noscript><p style="padding:24px;text-align:center">Bincang Bisnis memerlukan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+<div id="home">
+<header class="hero">
+<svg class="waves" viewBox="0 0 800 600" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#2C7C8A" stroke-width="1.2"><path d="M0 120C150 80 250 160 400 120S650 80 800 130"/><path d="M0 220C150 180 250 260 400 220S650 180 800 230"/><path d="M0 330C150 290 250 370 400 330S650 290 800 340"/><path d="M0 440C150 400 250 480 400 440S650 400 800 450"/></g></svg>
+<div class="wrap" style="display:flex;flex-direction:column;flex:1;width:100%">
+<nav><a class="logo" href="#beranda">Bincang Bisnis</a>
+<div class="pill"><a class="on" href="#beranda">Beranda</a><a href="#kategori">Kategori</a><a href="#forum">Forum</a><a href="#tentang">Tentang</a><button class="strong" data-new>Buat Thread</button><a class="strong" data-auth href="#masuk" style="background:var(--accent);color:#06323D">Gabung</a></div></nav>
+<h1 class="word">BISNIS</h1>
+<svg class="trail" viewBox="0 0 160 210" aria-hidden="true"><path d="M80 0 L96 40 L84 38 L112 210 L48 210 L76 38 L64 40Z" fill="#fff" opacity=".9"/></svg>
+<div class="hero-bottom">
+<div><p>Tempat pelaku usaha Indonesia bertanya, berbagi pengalaman, dan tumbuh bersama. Dari ide pertama sampai omzet pertama, ada yang menjawab.</p><a class="btn" id="heroCta" href="#daftar">↗ Gabung gratis</a><a class="gl" href="#masuk">Sudah punya akun? Masuk</a></div>
+<div class="teaser"><div><b>12 rb</b><span>anggota usaha</span></div><div><b>38 kota</b><span>di Indonesia</span></div><div><b>Gratis</b><span>untuk bergabung</span></div></div><a class="watch" href="#forum"><span class="thumb"></span><span class="play"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 1l12 7-12 7z" fill="#fff"/></svg></span><span>Lihat diskusi<br><i>terpopuler minggu ini</i></span></a>
+</div></div>
+</header>
+<div class="dhead" id="subhead"><div class="wrap"><nav><a class="logo" href="#beranda">Bincang Bisnis</a><div class="pill" id="subpill"><a href="#beranda">Beranda</a><a href="#kategori" data-p="kategori">Kategori</a><a href="#forum" data-p="forum">Forum</a><a href="#tentang" data-p="tentang">Tentang</a><button class="strong" data-new>Buat Thread</button><a class="strong" data-auth href="#masuk">Gabung</a></div></nav><h1 id="subtitle"></h1><div class="meta" id="subdesc" style="margin-top:8px"></div></div></div>
+
+<div class="wrap">
+<section class="sec" id="kategori"><div class="sh"><h2>Kategori Diskusi</h2><div class="arrows"><button class="arr" id="pv" aria-label="Sebelumnya">‹</button><button class="arr d" id="nx" aria-label="Berikutnya">›</button></div></div><div class="fleet" id="fleet"></div></section>
+
+<section class="sec" id="forum"><div class="sh"><h2>Diskusi Terbaru</h2><button class="btn dark" data-new>↗ Buat thread</button></div>
+<div class="forum"><div class="tools"><input class="search" id="q" type="search" placeholder="Cari topik, misalnya pajak UMKM" aria-label="Cari diskusi"><div class="tabs"><button class="chip" data-s="new" aria-pressed="true">Terbaru</button><button class="chip" data-s="hot" aria-pressed="false">Terpopuler</button></div></div>
+<div class="chips" id="chips"></div><div id="list" aria-live="polite"></div></div></section>
+
+<section class="sec" id="tentang"><div class="about"><div><span class="script">Tentang kami</span><h2>Lahir dari obrolan warung, tumbuh jadi komunitas</h2><p style="margin-top:12px">Bincang Bisnis dibuat supaya pertanyaan seputar usaha tidak berhenti di grup chat. Setiap jawaban terbaik tersimpan dan bisa dicari siapa saja.</p><div class="stats"><div><b>12 rb</b><span>anggota usaha</span></div><div><b>38 kota</b><span>di seluruh Indonesia</span></div></div><button class="btn dark" data-new>↗ Tanya sekarang</button></div>
+<div class="pics"><div class="pic pic1" role="img" aria-label="Pemilik usaha kecil"></div><div class="pic pic2" role="img" aria-label="Pengusaha bekerja"></div></div></div></section>
+
+<section class="sec cur"><span class="script">Pilihan</span><h2 style="font-size:clamp(28px,4vw,40px)">Topik yang Paling Dicari</h2><p class="sub">Mulai dari topik yang sering ditanyakan pelaku usaha baru.</p>
+<div class="cgrid"><div class="big"><h3>Satu pertanyaan, banyak jawaban</h3></div><div class="small" id="topics"></div></div></section>
+<footer>© 2026 Bincang Bisnis. Prototipe forum bisnis.</footer>
+</div></div>
+
+<div id="thread" hidden></div>
+<div id="page" hidden></div>
+
+<dialog id="dlg"><h2 style="font-size:24px">Buat thread baru</h2>
+<label for="nt">Judul</label><input type="text" id="nt" placeholder="Tulis pertanyaan atau topik Anda">
+<label for="nc">Kategori</label><select id="nc"></select>
+<label for="nb">Isi</label><textarea id="nb" rows="5" placeholder="Jelaskan jenis usaha, kota, dan kendala Anda"></textarea>
+<div class="row"><button class="btn line" id="cancel">Batal</button><button class="btn gold" id="post">Terbitkan thread</button></div></dialog>
+<nav class="tabbar" aria-label="Navigasi utama"><a href="#beranda"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>Beranda</a><a href="#kategori"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Kategori</a><button class="mid" data-new><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Buat</button><a href="#forum"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Forum</a><a data-auth href="#masuk"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Masuk</span></a></nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/forum.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/moderasi.js"></script>
+<script src="js/router.js"></script>
+<script src="js/events.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

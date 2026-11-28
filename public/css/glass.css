@@ -1,0 +1,32 @@
+/* css/glass.css: Efek kaca dan latar gradasi */
+:root{--glass:rgba(255,255,255,.55);--gline:rgba(255,255,255,.75);--gshadow:0 8px 32px rgba(11,59,70,.10);--gin:rgba(255,255,255,.5)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:rgba(18,50,60,.55);--gline:rgba(255,255,255,.12);--gshadow:0 8px 32px rgba(0,0,0,.35);--gin:rgba(255,255,255,.06)}}
+:root[data-theme="dark"]{--glass:rgba(18,50,60,.55);--gline:rgba(255,255,255,.12);--gshadow:0 8px 32px rgba(0,0,0,.35);--gin:rgba(255,255,255,.06)}
+body{background:radial-gradient(60vw 50vh at 8% 12%,rgba(60,190,190,.28),transparent 70%),radial-gradient(50vw 45vh at 95% 40%,rgba(80,150,230,.22),transparent 70%),radial-gradient(55vw 50vh at 20% 95%,rgba(40,170,140,.20),transparent 70%),var(--bg);background-attachment:fixed}
+.cc,.forum,.about,.tc,.post,.big,dialog{background:var(--glass);border:1px solid var(--gline);box-shadow:var(--gshadow);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+.big{background:radial-gradient(circle at 70% 25%,rgba(120,230,230,.6) 0,transparent 45%),linear-gradient(160deg,rgba(11,143,154,.85),rgba(6,50,61,.9));border-color:rgba(255,255,255,.3)}
+.cc,.tc{transition:transform .2s,box-shadow .2s}
+.cc:hover,.tc:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(11,59,70,.16)}
+.thread{border-top:1px solid var(--gline)}
+.thread:first-child{border-top:0}
+.search,textarea,input[type=text],select{background:var(--gin);border:1px solid var(--gline);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.chip{background:var(--gin);border:1px solid var(--gline)}
+.chip[aria-pressed="true"]{background:var(--tile);border-color:var(--tile)}
+.vote,.arr{background:var(--gin);border:1px solid var(--gline);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.vote[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.arr.d{background:var(--tile);border-color:var(--tile)}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.btn{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn.dark{background:var(--tile);border-color:rgba(255,255,255,.25);box-shadow:0 6px 18px rgba(11,74,87,.3)}
+.btn.line{background:var(--gin);border-color:var(--gline)}
+.watch .play{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero::before,.dhead::before{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(90,220,220,.35),transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:460px;height:460px;left:-160px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(70,140,230,.3),transparent 65%);pointer-events:none}
+.dhead{position:relative;overflow:hidden}
+.dhead .wrap{position:relative}
+.post.best{border:2px solid var(--ok)}
+.tag{background:var(--gin);border:1px solid var(--gline)}
+.dhead .tag{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25)}
+dialog{background:var(--glass);-webkit-backdrop-filter:blur(26px) saturate(170%);backdrop-filter:blur(26px) saturate(170%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:rgba(255,255,255,.92)}}
+@media (prefers-color-scheme:dark){@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root:not([data-theme="light"]){--glass:rgba(18,50,60,.95)}}}

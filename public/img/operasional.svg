@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16A0A8"/><stop offset="1" stop-color="#06323D"/></linearGradient>
+<radialGradient id="r" cx=".7" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/><rect width="800" height="600" fill="url(#r)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"><path d="M0 180.0C160.0 120.0 280.0 252.0 400.0 180.0S640.0 120.0 800 192.0"/><path d="M0 330.0C160.0 270.0 280.0 402.0 400.0 330.0S640.0 270.0 800 341.99999999999994"/></g>
+
+<g fill="#fff" fill-opacity="0.92"><rect x="150" y="360" width="200" height="150" rx="10"/><rect x="370" y="360" width="200" height="150" rx="10"/><rect x="260" y="200" width="200" height="150" rx="10"/></g>
+<g fill="#16A0A8" opacity=".6"><rect x="230" y="360" width="40" height="46"/><rect x="450" y="360" width="40" height="46"/><rect x="340" y="200" width="40" height="46"/></g>
+<path d="M600 300h120M600 340h90" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/></svg>

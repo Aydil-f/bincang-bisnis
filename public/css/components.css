@@ -1,0 +1,27 @@
+/* css/components.css: Kartu post, header halaman, form, dialog, toast */
+.post{background:var(--card);border-radius:20px;padding:20px;margin-bottom:12px}
+.post.best{outline:2px solid var(--ok)}
+.post p{margin:10px 0 0;max-width:70ch}
+.who{display:flex;align-items:center;gap:10px}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:600;background:var(--tile);color:#fff}
+.who b{display:block;line-height:1.2}
+.who span{font-size:13px;color:var(--muted)}
+.dhead{background:var(--deep);color:#fff;margin:10px;border-radius:22px;padding:20px 0 30px}
+.dhead h1{font-size:clamp(26px,4vw,40px);margin-top:26px;max-width:24ch}
+.dhead .meta{color:#B7D0D5}
+.dhead .tag{background:rgba(255,255,255,.14);color:#fff}
+textarea,input[type=text],select{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px}
+label{display:block;margin:12px 0 4px;font-weight:600}
+dialog{border:0;border-radius:20px;padding:24px;width:min(520px,92vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(3,20,26,.6)}
+.row{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--deep);color:#fff;padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
+.toast.on{opacity:1}
+.del{margin-left:auto;align-self:flex-start;border:1px solid var(--gline);background:var(--gin);color:#C0392B;border-radius:10px;padding:5px 12px;font-size:13px;font-weight:600;transition:background .2s,border-color .2s,transform .12s}
+.del:hover{background:rgba(217,83,79,.14);border-color:currentColor}
+.del:active{transform:scale(.96)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .del{color:#FF8F80}}
+:root[data-theme="dark"] .del{color:#FF8F80}
+select option{background:var(--card);color:var(--ink)}
+select option:checked{background:var(--tile);color:#fff}

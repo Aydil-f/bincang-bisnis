@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2BA37A"/><stop offset="1" stop-color="#0B4A57"/></linearGradient>
+<radialGradient id="r" cx=".7" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/><rect width="800" height="600" fill="url(#r)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"><path d="M0 180.0C160.0 120.0 280.0 252.0 400.0 180.0S640.0 120.0 800 192.0"/><path d="M0 330.0C160.0 270.0 280.0 402.0 400.0 330.0S640.0 270.0 800 341.99999999999994"/></g>
+
+<g fill="#fff" fill-opacity="0.92"><ellipse cx="300" cy="440" rx="120" ry="34"/><rect x="180" y="390" width="240" height="50"/><ellipse cx="300" cy="390" rx="120" ry="34"/>
+<rect x="180" y="340" width="240" height="50"/><ellipse cx="300" cy="340" rx="120" ry="34"/></g>
+<ellipse cx="300" cy="340" rx="90" ry="22" fill="#2BA37A" opacity=".5"/>
+<circle cx="560" cy="260" r="100" fill="#fff" fill-opacity="0.92"/><circle cx="560" cy="260" r="72" fill="#2BA37A" opacity=".55"/><path d="M560 215v90M535 240h40a15 15 0 0 1 0 30h-40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>

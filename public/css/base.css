@@ -1,0 +1,14 @@
+/* css/base.css: Token warna, reset, tipografi, mode gelap */
+:root{--bg:#EEF3F7;--card:#fff;--ink:#0B3B46;--muted:#587078;--line:#DCE6EB;--deep:#06323D;--tile:#0B4A57;--accent:#2EC4B6;--ok:#1B7F4B;--chip:#E4EEF2;--stripe:#B9C9CB;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081A20;--card:#0F2A32;--ink:#E4F0F3;--muted:#90A9AF;--line:#1E4048;--tile:#16707F;--chip:#163640}}
+:root[data-theme="dark"]{--bg:#081A20;--card:#0F2A32;--ink:#E4F0F3;--muted:#90A9AF;--line:#1E4048;--tile:#16707F;--chip:#163640}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Urbanist,system-ui,sans-serif}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;font-weight:600;margin:0;line-height:1.15}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}

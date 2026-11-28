@@ -1,0 +1,21 @@
+/* css/hero.css: Hero beranda dan navigasi */
+.hero{margin:10px;border-radius:22px;background:var(--deep);color:#fff;position:relative;overflow:hidden;min-height:620px;padding:20px 0 34px;display:flex;flex-direction:column}
+.hero svg.waves{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font:600 30px Fredoka,sans-serif;text-decoration:none;color:#fff}
+.pill{display:flex;gap:4px;background:rgba(255,255,255,.1);border-radius:14px;padding:6px;align-items:center;flex-wrap:wrap}
+.pill a,.pill button{border:0;background:none;color:#fff;text-decoration:none;padding:7px 14px;border-radius:10px;font-size:14px;font-weight:500;opacity:.8}
+.pill a:hover,.pill button:hover{opacity:1;background:rgba(255,255,255,.12)}
+.pill .on{opacity:1;background:rgba(255,255,255,.18)}
+.pill .strong{opacity:1;background:rgba(255,255,255,.16)}
+.word{position:relative;z-index:2;font:400 clamp(88px,23vw,290px)/.95 "Archivo Black",sans-serif;text-align:center;margin:40px 0 0;letter-spacing:.01em;background:repeating-linear-gradient(180deg,var(--stripe) 0 .05em,transparent .05em .075em);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero-bottom{position:relative;z-index:2;margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hero p{max-width:380px;margin:0 0 16px;opacity:.9}
+.btn{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;border-radius:12px;padding:10px 18px;font-weight:600;display:inline-flex;gap:8px;align-items:center;text-decoration:none}
+.btn.dark{background:var(--deep);border-color:var(--deep);color:#fff}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#06323D}
+.btn.line{background:none;border-color:var(--line);color:var(--ink)}
+.trail{position:absolute;left:50%;bottom:0;width:160px;height:210px;transform:translateX(-50%);z-index:1}
+.watch{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
+.watch .thumb{width:140px;height:56px;border-radius:30px;background:linear-gradient(120deg,#1AA3A3,#0B6E7B 60%,#e6f4f1);border:3px solid rgba(255,255,255,.4)}
+.watch .play{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center}

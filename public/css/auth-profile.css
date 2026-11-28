@@ -1,0 +1,18 @@
+/* css/auth-profile.css: Halaman masuk/daftar dan profil */
+.auth{max-width:440px;margin:26px auto}
+.seg{display:flex;gap:6px;margin-bottom:6px}
+input[type=password]{width:100%;border:1px solid var(--gline);background:var(--gin);border-radius:12px;padding:10px 12px}
+.pf{display:flex;gap:18px;align-items:center;margin-top:24px;flex-wrap:wrap}
+.pf .av{width:84px;height:84px;font-size:30px;background:var(--accent);color:#06323D;flex:none}
+.dhead .pf h1{margin:0}
+.stat4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.stat4 .post{margin:0;text-align:center;padding:16px}
+.stat4 b{display:block;font:600 28px Fredoka,sans-serif}
+@media(max-width:620px){.stat4{grid-template-columns:1fr 1fr}}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.who b a{text-decoration:none}.who b a:hover,.meta a:hover{text-decoration:underline}
+.tabbar{display:none}
+.pw{position:relative}
+.pw input{padding-right:108px}
+.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--tile);font-weight:600;font-size:14px;padding:8px 10px;border-radius:8px}
+.eye:hover{background:var(--chip)}
