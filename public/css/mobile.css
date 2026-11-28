@@ -1,0 +1,27 @@
+/* css/mobile.css: Penyesuaian tampilan ponsel. Dimuat paling akhir supaya menimpa aturan lain. */
+
+/* Tombol aksi moderator di halaman thread: sebelumnya putih di atas latar terang sehingga tidak terbaca */
+.modbar .btn{background:var(--deep);border-color:var(--deep);color:#fff}
+.modbar .btn:hover{filter:brightness(1.2)}
+
+@media(max-width:700px){
+  /* Hero: kata BISNIS lebih besar (muat sampai layar 320px), ruang kosong di bawahnya diisi panah */
+  .hero{min-height:0;padding:16px 0 22px}
+  .word{font-size:21vw;margin:26px 0 0}
+  .trail{display:block;position:relative;left:auto;bottom:auto;transform:none;flex:none;width:76px;height:100px;margin:14px auto 0}
+  .hero-bottom{margin-top:28px;gap:18px;width:100%}
+  .watch{width:100%}
+
+  /* Sebelum login: hero tetap setinggi layar, kata + panah ditaruh di tengah ruang yang tersisa */
+  body.guest .hero{min-height:calc(100svh - 16px)}
+  body.guest .word{margin-top:auto}
+  body.guest .trail{margin-bottom:auto}
+  body.guest .hero-bottom{margin-top:24px}
+  body.guest .teaser{width:100%;justify-content:space-between;gap:10px;padding:12px 14px}
+  body.guest .teaser>div{flex:1;min-width:0}
+  .teaser b{font-size:20px;white-space:nowrap}
+  .teaser span{display:block;font-size:12px;line-height:1.3}
+
+  /* Area sentuh yang lebih nyaman */
+  .chip{min-height:40px}
+}
